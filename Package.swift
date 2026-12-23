@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Koog",
-            url: "https://github.com/JetBrains/koog/releases/download/1.4.0/Koog-1.4.0.xcframework.zip",
-            checksum: "08ed5bb6ecb39a4c442a077d75b61083bcffd9f91476fa977d2f9c3b67e9d327"
+            url: "https://github.com/JetBrains/koog/releases/download/1.5.0/Koog-1.5.0.xcframework.zip",
+            checksum: "f675208e29ac672214f30a7417d71288ac0fe6c0c86bd8692f82bac77c8539ec"
         ),
     ]
 )
